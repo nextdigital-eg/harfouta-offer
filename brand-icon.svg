@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- BARAEM — a sprout drawn in the app's own hand: cream ground, ink outline, warm palette.
+       Shapes stay inside the middle 70% so the maskable version is never clipped. -->
+  <rect width="512" height="512" rx="112" fill="#fbf4e6"/>
+  <path d="M256 402V236" stroke="#3a2a1f" stroke-width="34" stroke-linecap="round" fill="none"/>
+  <path d="M256 240C256 168 198 128 126 128C126 202 186 240 256 240Z" fill="#7ba05b" stroke="#3a2a1f" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M256 218C256 152 310 116 378 116C378 184 322 218 256 218Z" fill="#a9c98d" stroke="#3a2a1f" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M150 404C150 404 200 380 256 380C312 380 362 404 362 404" stroke="#c4562f" stroke-width="26" stroke-linecap="round" fill="none"/>
+  <circle cx="256" cy="236" r="20" fill="#e0a32e" stroke="#3a2a1f" stroke-width="14"/>
+</svg>
